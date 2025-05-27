@@ -4,7 +4,7 @@ import { PricingCard } from '@/components/landing/PricingCard';
 const pricingPlans = [
   {
     planName: 'Starter',
-    price: '₹1,999',
+    price: '₹199',
     description: 'For new restaurants and small setups looking for essential POS features.',
     features: [
       'Basic POS & Billing',
@@ -18,7 +18,7 @@ const pricingPlans = [
   },
   {
     planName: 'Pro',
-    price: '₹3,999',
+    price: '₹1,999',
     description: 'For growing businesses needing advanced features and integrations.',
     features: [
       'All Starter features',

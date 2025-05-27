@@ -55,7 +55,7 @@ const trendingTopics = [
   'Best CRM tools for small cafés',
   'Cost breakdown: Cloud Kitchen vs Dine-in',
   'Billing software checklist for 2025',
-  'How Petpooja clients save ₹20K/month in ops cost',
+  'How Grendel Graphs clients save ₹20K/month in ops cost',
   '5 Marketing Tricks to Double Walk-ins',
 ];
 
@@ -157,7 +157,7 @@ export default function BlogPage() {
               <Mail className="h-12 w-12 text-primary mx-auto mb-4" />
               <h2 className="text-2xl font-bold text-foreground mb-2">Subscribe to the Blog</h2>
               <p className="text-foreground/75 mb-6">
-                Stay ahead of your competition. Join 15,000+ foodpreneurs who receive monthly insights, playbooks & product tips from Petpooja.
+                Stay ahead of your competition. Join 15,000+ foodpreneurs who receive monthly insights, playbooks & product tips from Grendel Graphs.
               </p>
               <form className="flex flex-col sm:flex-row gap-3">
                 <Input type="email" placeholder="Enter your email" className="flex-grow text-base" aria-label="Email for subscription"/>
@@ -167,12 +167,12 @@ export default function BlogPage() {
           </Card>
         </Container>
 
-        {/* Why Follow Petpooja Blog Section */}
+        {/* Why Follow Grendel Graphs Blog Section */}
         <section className="bg-secondary/40 py-16 md:py-20">
           <Container>
             <div className="text-center mb-12">
               <Brain className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h2 className="text-3xl font-bold text-foreground sm:text-4xl">Why Follow Petpooja Blog?</h2>
+              <h2 className="text-3xl font-bold text-foreground sm:text-4xl">Why Follow Grendel Graphs Blog?</h2>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
               {whyFollowItems.map((item) => (
@@ -196,10 +196,10 @@ export default function BlogPage() {
               <Link href="/#contact"><Mail className="mr-2 h-5 w-5" /> Contact Us</Link>
             </Button>
             <Button size="lg" variant="outline" asChild className="border-primary text-primary hover:bg-primary/5">
-              <Link href="tel:1800000XXXX"><Phone className="mr-2 h-5 w-5" /> 1800-XXX-XXXX</Link>
+              <Link href="tel:9340785987"><Phone className="mr-2 h-5 w-5" /> 9340785987</Link>
             </Button>
             <Button size="lg" variant="outline" asChild className="border-primary text-primary hover:bg-primary/5">
-              <Link href="https://wa.me/911234567890" target="_blank" rel="noopener noreferrer">
+              <Link href="https://wa.me/9340785987" target="_blank" rel="noopener noreferrer">
                 <MessageSquare className="mr-2 h-5 w-5" /> WhatsApp Chat
               </Link>
             </Button>
@@ -210,7 +210,7 @@ export default function BlogPage() {
         <section className="py-20 md:py-28 bg-gradient-to-t from-primary/10 to-background">
           <Container className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-6">
-              Discover how Petpooja can transform your business
+              Discover how Grendel Graphs can transform your business
             </h2>
             <div className="flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-6 text-lg text-green-600 mb-10">
               <span className="flex items-center"><CheckCircle2 className="h-6 w-6 mr-2"/>One POS for billing, orders & analytics</span>

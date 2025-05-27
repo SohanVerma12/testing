@@ -3,6 +3,9 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, MountainIcon } from 'lucide-react';
+import logo from "../../assets/logo.png";
+
+import Image from 'next/image';
 
 export function Navbar() {
   const navItems = [
@@ -20,8 +23,15 @@ export function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
-          <MountainIcon className="h-6 w-6 text-primary" />
-          <span className="text-xl font-bold">Petpooja</span>
+          {/* <MountainIcon className="h-6 w-6 text-primary" /> */}
+          {/* <span className="text-xl font-bold">
+          <img src={logo.src} alt="Petpooja Logo" style={{width: "80%", height: "80%"}} /></span> */}
+            <Image
+      src={logo}
+      alt="My photo"
+      width={170}
+      height={170}
+    />
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
           {navItems.map((item) => (

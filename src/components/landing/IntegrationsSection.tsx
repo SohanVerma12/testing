@@ -1,13 +1,19 @@
 import Image from 'next/image';
 import { Container } from '@/components/landing/Container';
+import zomoto from '../../assets/zomoto.png';
+import swiggy from '../../assets/swiggy.png';
+import paytm from '../../assets/paytm.png';
+import razorpay from '../../assets/razorpay.png';
+import googlemybussiness from '../../assets/googlemybussiness.png';
+import logo from '../../assets/logo.png';
 
 const integrations = [
-  { name: 'Zomato', logoUrl: 'https://placehold.co/150x60.png', hint: 'food delivery logo' },
-  { name: 'Swiggy', logoUrl: 'https://placehold.co/150x60.png', hint: 'food delivery logo' },
-  { name: 'Razorpay', logoUrl: 'https://placehold.co/150x60.png', hint: 'payment gateway logo' },
-  { name: 'Paytm', logoUrl: 'https://placehold.co/150x60.png', hint: 'payment gateway logo' },
-  { name: 'Tally', logoUrl: 'https://placehold.co/150x60.png', hint: 'accounting software logo' },
-  { name: 'Google My Business', logoUrl: 'https://placehold.co/150x60.png', hint: 'business listing logo' },
+  { name: 'Zomato', logoUrl: zomoto, hint: 'food delivery logo' },
+  { name: 'Swiggy', logoUrl: swiggy, hint: 'food delivery logo' },
+  { name: 'Paytm', logoUrl: paytm, hint: 'payment gateway logo' },
+  { name: 'Razorpay', logoUrl: razorpay, hint: 'payment gateway logo' },
+  { name: 'logo', logoUrl: logo, hint: 'accounting software logo' },
+  { name: 'Google My Business', logoUrl: googlemybussiness, hint: 'business listing logo' },
 ];
 
 export function IntegrationsSection() {
@@ -18,7 +24,7 @@ export function IntegrationsSection() {
           Seamless Integrations
         </h2>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/70">
-          Connect Petpooja with your favorite tools to streamline operations and enhance customer experience.
+          Connect Grendel Graphs with your favorite tools to streamline operations and enhance customer experience.
         </p>
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center">
